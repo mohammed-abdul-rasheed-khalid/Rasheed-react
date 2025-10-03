@@ -1,0 +1,6 @@
+/* Add your global styles here */
+body {
+  background: linear-gradient(45deg, #0d0122, #318235);
+  min-height: -webkit-fill-available;
+  height: -webkit-fill-available;
+}

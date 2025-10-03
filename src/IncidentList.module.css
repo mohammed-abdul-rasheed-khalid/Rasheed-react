@@ -1,0 +1,79 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 24px;
+}
+
+/* Light mode */
+.light .incidentForm {
+  background: #152d16;
+  color: #000;
+}
+
+/* Dark mode */
+.dark .incidentForm {
+  background: #152d16;
+  color: #fff;
+}
+
+.incidentForm {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 12px;
+  margin-bottom: 24px;
+  border: 3px solid #0d0f0d;
+  align-items: center;
+  padding: 18px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.incidentInput,
+.incidentSelect {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  min-width: 120px;
+}
+
+.incidentButton {
+  padding: 8px 20px;
+  background: #12751a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+/* Backgrounds for light/dark */
+.light {
+  background-color: #f9f9f9;
+  color: #000;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Make incident cards adapt */
+.dark .card {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  color: #f1f1f1;
+}
+
+.light .card {
+  background: #e3f0ff;
+  border: 2px solid #c6e3ff;
+  color: #0d2346;
+}

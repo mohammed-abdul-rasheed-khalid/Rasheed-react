@@ -1,0 +1,33 @@
+.welcome {
+  text-align: center;
+  font-size: 50px;
+  margin: 300px 0;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Light mode */
+.light {
+  color: #0d2346;
+  background: #f5f5f5;
+}
+
+/* Dark mode */
+.dark {
+  color: #ffffff;
+  background: #061320;
+}
+
+.joke {
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+/* Joke colors */
+.light .joke {
+  color: #333;
+}
+
+.dark .joke {
+  color: #f5f2f2;
+}

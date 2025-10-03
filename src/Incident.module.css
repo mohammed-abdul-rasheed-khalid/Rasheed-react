@@ -1,0 +1,49 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 12px;
+  border: solid;
+  padding: 18px;
+  margin: 14px auto;
+  width: 420px;
+  transition: box-shadow 0.2s;
+}
+
+/* Light mode */
+.light .card {
+  background: #e3f0ff;
+  border: 2px solid #c6e3ff;
+  color: #0d2346;
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.15);
+}
+
+.light .card h3 {
+  color: #1976d2;
+}
+
+.light .card:hover {
+  box-shadow: 0 8px 24px rgba(25, 118, 210, 0.25);
+}
+
+/* Dark mode */
+.dark .card {
+  background: #1e1e1e;
+  border: 2px solid #333;
+  color: #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.dark .card h3 {
+  color: #90caf9;
+}
+
+.dark .card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+}
+
+.card p {
+  margin: 4px 0;
+}
