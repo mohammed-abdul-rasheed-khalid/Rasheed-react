@@ -1,9 +1,10 @@
-import { useReducer, useState } from "react";
+import { useReducer } from "react";
+import { Routes, Route } from "react-router-dom";
 import incidentsData from "./data";
 import Home from "./Home";
 import Header from "./Header";
 import Welcome from "./Welcome";
-import { DarkModeProvider } from "./DarkModeContext";  // ✅ import provider
+import { DarkModeProvider } from "./DarkModeContext";
 
 function incidentReducer(state, action) {
   switch (action.type) {
@@ -17,19 +18,18 @@ function incidentReducer(state, action) {
 }
 
 function App() {
-  const [view, setView] = useState("incidents");
   const [incidents, dispatch] = useReducer(incidentReducer, incidentsData);
 
   return (
     <DarkModeProvider>
-      <div>
-        <Header setView={setView} />
-        {view === "incidents" ? (
-          <Home incidents={incidents} dispatch={dispatch} />
-        ) : (
-          <Welcome />
-        )}
-      </div>
+      <Header />
+      <Routes>
+        {/* Home/Incidents Page */}
+        <Route path="/incidents" element={<Home incidents={incidents} dispatch={dispatch} />} />
+
+        {/* Welcome Page */}
+        <Route path="/" element={<Welcome />} />
+      </Routes>
     </DarkModeProvider>
   );
 }
